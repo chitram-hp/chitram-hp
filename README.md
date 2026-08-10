@@ -36,24 +36,24 @@
 
 ## 🍵 Tech Stack
 
-<table width="100%">
+<table align="center">
 <tr>
-<td width="50%" valign="top">
+<td align="center" width="50%" valign="top">
 
 **Languages**
 
-<p>
+<p align="center">
 <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/></a>&nbsp;
 <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>&nbsp;
 <a href="https://www.w3schools.com/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/></a>&nbsp;
 <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a>
 
 </td>
-<td width="50%" valign="top">
+<td align="center" width="50%" valign="top">
 
 **Frameworks & Libraries**
 
-<p>
+<p align="center">
 <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/></a>&nbsp;
 <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="flask" width="40" height="40"/></a>&nbsp;
 <a href="https://www.tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="tailwind" width="40" height="40"/></a>&nbsp;
@@ -64,20 +64,20 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td align="center" width="50%" valign="top">
 
 **Databases**
 
-<p>
+<p align="center">
 <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/></a>&nbsp;
 <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a>
 
 </td>
-<td width="50%" valign="top">
+<td align="center" width="50%" valign="top">
 
 **Tools**
 
-<p>
+<p align="center">
 <a href="https://github.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original-wordmark.svg" alt="github" width="40" height="40"/></a>&nbsp;
 <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original-wordmark.svg" alt="vscode" width="40" height="40"/></a>&nbsp;
 <a href="https://jupyter.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original-wordmark.svg" alt="jupyter" width="40" height="40"/></a>
@@ -90,8 +90,8 @@
 
 | Project | Description | Tech Stack |
 |:---|:---|:---|
-| 🏥 **Orion Care** – Healthcare Web App | Responsive healthcare website with an intuitive UI, deployed on Render | React.js, HTML5, CSS3, Tailwind CSS, Render, MongoDB |
-| 🌐 **CityWeave AI** — Community Intelligence Platform | Full-stack platform with auth, community posts, real-time feeds, and AI semantic search via VectorDB | Python, Endee Vector DB, MySQL, SentenceTransformers, HTML, CSS, JavaScript |
+| 🏥 **Orion Care** – Healthcare Web App | Responsive healthcare website with an intuitive UI, deployed on Render | React.js, JavaScript, HTML5, CSS3, Tailwind CSS, Render |
+| 🌐 **CityWeave AI** — Community Intelligence Platform | Full-stack platform with JWT + bcrypt auth, community posts, real-time feeds, AI semantic search via Endee Vector DB, and a glassmorphism UI | Python, FastAPI, SentenceTransformers, Endee Vector DB, MySQL, JWT, HTML, CSS, JS |
 | 🌾 **Crop Yield Prediction & Optimization** | ML model predicting crop yield from environmental & agricultural data with full preprocessing pipeline | Python, Scikit-learn, Pandas, NumPy, Matplotlib |
 | ❤️ **CardioInsight** — Infosys SpringBoard Internship | Real-time cardiovascular risk prediction with PDF reports; Random Forest model — **+12% accuracy, +30% efficiency** | Next.js, TypeScript, Flask, MongoDB, Scikit-learn |
 
